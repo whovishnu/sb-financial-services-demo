@@ -2,6 +2,10 @@
 
 A responsive static website concept for an insurance and financial services business in HSR Layout, Bengaluru.
 
+## Live demo
+
+[View the website](https://whovishnu.github.io/sb-financial-services-demo/)
+
 ## Demo features
 
 - Responsive single-page layout
